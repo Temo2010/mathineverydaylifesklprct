@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Applications in Real Life</title>
+    <style>
+        /* Importing custom font */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #1E3E62; /* Darker chalkboard-like background */
+            color: #fff; /* White text for contrast */
+        }
+
+        .container {
+            width: 80%;
+            max-width: 800px;
+            text-align: center;
+         
+        }
+
+        .slide {
+            display: none;
+            padding: 25px;
+            background-color: rgba(255, 255, 255, 0.1); /* Slightly transparent for a chalkboard effect */
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .slide.active {
+            display: block;
+        }
+
+        h2, h3 {
+            color: #fff; /* White headers for visibility */
+            font-weight: 600;
+        }
+
+        p, ul {
+            text-align: left;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .example-img {
+            display: block;
+            margin: 20px auto;
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 2px solid #d3d3d3;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .receipt {
+            margin-top: 30px;
+            background-color: #0B192C;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .receipt h3 {
+            text-align: center;
+            margin-bottom: 15px;
+            border-bottom: 1px dashed #aaa;
+            padding-bottom: 5px;
+            font-family: 'Courier New', monospace;
+        }
+
+        .receipt .details {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+
+        .receipt p {
+            font-family: 'Courier New', monospace;
+        }
+
+        .navigation {
+            margin-top: 20px;
+        }
+
+        .navigation button {
+            padding: 12px 24px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            margin: 5px;
+            color: #1e3d59;
+            background-color: #ffa500; /* Muted orange */
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+      
+      button{
+         padding: 12px 24px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            margin: 5px;
+            color: #1e3d59;
+            background-color: #ffa500; /* Muted orange */
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        
+      }
+      
+      mark{
+        border-radius: 3px;
+        background-color: #ffa500;
+      }
+
+        .navigation button:hover {
+            background-color: #ff7f00; /* Darker orange on hover */
+            transform: scale(1.05);
+        }
+
+        .navigation button:disabled {
+            background-color: #bbb; /* Gray for disabled */
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Slide 1: Introduction -->
+        <div class="slide active" id="slide1">
+            <h2>How Math Helps Us in Everyday Life</h2>
+            <p>Math is everywhere in our daily lives! Let’s see some practical uses:</p>
+            <ul>
+                <li>1. Planning a budget for a school event</li>
+                <li>2. Designing a playground with shapes</li>
+                <li>3. Adjusting recipes using ratios</li>
+            </ul>
+        </div>
+
+        <!-- Slide 2: Budgeting with Algebra -->
+        <div class="slide" id="slide2">
+            <h2>1. Planning a Budget for a School Event</h2>
+            <p><strong>Example:</strong> Imagine we have $500 to spend on a school event. Each student’s ticket costs $20. How many students can we invite without going over budget?</p>
+            <p><strong>Setting Up the Math:</strong><br>
+                Let <i>x</i> be the number of students.<br>
+                The equation is: <strong>20x = 500</strong></p>
+            <p><strong>Finding the Answer:</strong><br>
+                To find <i>x</i>, we divide both sides by 20:<br>
+                <strong>x = 500 ÷ 20 = 25</strong><br>
+                <strong>Conclusion:</strong> We can invite 25 students with our budget!</p>
+            
+            <div class="receipt">
+                <h3>Event Budget Breakdown</h3>
+                <div class="details">
+                    <p>Total Budget:</p>
+                    <p>$500</p>
+                </div>
+                <div class="details">
+                    <p>Cost per Ticket:</p>
+                    <p>$20</p>
+                </div>
+                <div class="linear-equation">
+                    <p><strong>Equation:</strong> <strong>20x = 500</strong></p>
+                    <p>Solution: <strong>x = 500 ÷ 20 = 25</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Designing a Playground -->
+        <div class="slide" id="slide3">
+            <h2>2. Using Geometry to Create a Playground</h2>
+            <img src="https://cdn.glitch.global/8554ad77-4900-4f68-b91f-4f69e89b488d/FEILD.png?v=1729950858712" 
+                 alt="Playground design image" class="example-img">
+            <div class="calculations">
+                <h3>Playground Measurements:</h3>
+                <ul>
+                    <li><strong>Field Length:</strong> 90 - 120 meters</li>
+                    <li><strong>Field Width:</strong> 45 - 90 meters</li>
+                    <li><strong>Goal Area:</strong> 18 meters wide times 5.5 meters deep</li>
+                    <li><strong>Penalty Area:</strong> 40.3 meters wide times 16.5 meters deep</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 4: Using Ratios in Recipes -->
+        <div class="slide" id="slide4">
+            <h2>3. Understanding Ratios and Proportions</h2>
+            <p>Ratios and proportions help us compare amounts and find relationships between them.</p>
+            
+            <h3>What is a Ratio?</h3>
+            <p>A ratio shows the relationship between two numbers. It tells us how many times one number is contained in another. We can write it as <strong>a:b</strong> or <strong>a/b</strong>.</p>
+            <p><strong>Example:</strong> A ratio of 2 to 3 means for every 2 parts of one thing, there are 3 parts of another.</p>
+            
+            <h3>What is a Proportion?</h3>
+            <p>A proportion says that two ratios are equal. It looks like this: <strong>a:b = c:d</strong>.</p>
+            <p><strong>Example:</strong> The ratios 1:2 and 2:4 are equal, so they form a proportion (1/2 = 2/4).</p>
+        
+            <h3>Using Ratios in Recipes</h3>
+            <p>Let’s see how to use ratios to adjust a recipe:</p>
+            <p><strong>Original Recipe:</strong> Serves 4 people</p>
+            <ul>
+                <li>2 cups of orange juice</li>
+                <li>1 cup of mango juice</li>
+            </ul>
+            <p>To change this recipe to serve 8 people, we can double the amounts:</p>
+            <p>Original Ratio: <strong>Orange Juice : Mango Juice = 2 : 1</strong></p>
+            <p>For 8 servings:</p>
+            <h3>Final Recipe for Eight People:</h3>
+            <ul>
+                <li><strong>Orange Juice:</strong> We started with two cups, and since we are doubling the recipe, it will be <strong>4 cups.</strong></li>
+                <li><strong>Mango Juice:</strong> We started with one cup, and since we are doubling the recipe, it will be <strong>2 cups.</strong></li>
+            </ul>
+        </div>
+
+<div class="slide" id="slide6">
+    <h2>Questions</h2>
+    <div class="question">
+        <strong>Q1:</strong> How much can you spend on tickets if you have a budget of $500 and each ticket costs $20?
+        <ul>
+            <li><input type="radio" name="q1" value="a"> A) 20 students</li>
+            <li><input type="radio" name="q1" value="b"> B) 25 students</li>
+            <li><input type="radio" name="q1" value="c"> C) 30 students</li>
+            <li><input type="radio" name="q1" value="d"> D) 50 students</li>
+        </ul>
+    </div>
+    
+    <div class="question">
+        <strong>Q2:</strong> Which shape is NOT typically used in playground design?
+        <ul>
+            <li><input type="radio" name="q2" value="a"> A) Rectangle</li>
+            <li><input type="radio" name="q2" value="b"> B) Circle</li>
+            <li><input type="radio" name="q2" value="c"> C) Triangle</li>
+            <li><input type="radio" name="q2" value="d"> D) Pyramid</li>
+        </ul>
+    </div>
+    <button onclick="checkAnswers()">Check Answers</button>
+    <div id="result6"></div>
+</div>
+
+<!-- Slide 7: Questions Part 2 -->
+<div class="slide" id="slide7">
+    <h2>Questions</h2>
+    <div class="question">
+        <strong>Q3:</strong> If a recipe calls for a ratio of 2:1 for orange juice to mango juice, how much mango juice is needed if using 4 cups of orange juice?
+        <ul>
+            <li><input type="radio" name="q3" value="a"> A) 1 cup</li>
+            <li><input type="radio" name="q3" value="b"> B) 2 cups</li>
+            <li><input type="radio" name="q3" value="c"> C) 3 cups</li>
+            <li><input type="radio" name="q3" value="d"> D) 4 cups</li>
+        </ul>
+    </div>
+
+    <div class="question">
+        <strong>Q4:</strong> What is the purpose of using geometry in construction?
+        <ul>
+            <li><input type="radio" name="q4" value="a"> A) To measure angles and distances</li>
+            <li><input type="radio" name="q4" value="b"> B) To create artistic designs</li>
+            <li><input type="radio" name="q4" value="c"> C) To calculate budgets</li>
+            <li><input type="radio" name="q4" value="d"> D) To select materials</li>
+        </ul>
+    </div>
+    <button onclick="checkAnswers()">Check Answers</button>
+    <div id="result7"></div>
+</div>
+
+<!-- Slide 8: Questions Part 3 -->
+<div class="slide" id="slide8">
+    <h2>Questions</h2>
+    <div class="question">
+        <strong>Q5:</strong> Which of the following is an example of using math in daily financial decisions?
+        <ul>
+            <li><input type="radio" name="q5" value="a"> A) Cooking dinner</li>
+            <li><input type="radio" name="q5" value="b"> B) Planning a vacation budget</li>
+            <li><input type="radio" name="q5" value="c"> C) Selecting a movie</li>
+            <li><input type="radio" name="q5" value="d"> D) Gardening</li>
+        </ul>
+    </div>
+    <button onclick="checkAnswers()">Check Answers</button>
+    <div id="result8"></div>
+</div>
+
+
+
+        <!-- Slide 5: About Us -->
+        <div class="slide" id="slide5">
+            <h2>About Us</h2>
+            <p><mark>Motaem</mark> : Programmer , web designer , Problem solver , examples </p>
+          <p>
+            <mark>Omar hamza</mark> : Revision <br><br>
+            <mark>Mahmoud</mark> : Revision
+          </p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <button id="prevButton" onclick="changeSlide(-1)">Previous</button>
+            <button id="nextButton" id="nextButton" onclick="changeSlide(1)">Next</button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const nextButton = document.getElementById('nextButton');
+
+        function updateSlideVisibility() {
+            slides.forEach((slide, index) => {
+                slide.classList.toggle('active', index === currentSlide);
+            });
+
+            // Disable the next button on the last slide (About Us)
+            if (currentSlide === slides.length - 1) {
+                nextButton.disabled = true; // Disable the button
+            } else {
+                nextButton.disabled = false; // Enable the button
+            }
+        }
+
+        function changeSlide(direction) {
+            currentSlide += direction;
+
+            // Limit slide changes
+            if (currentSlide < 0) currentSlide = 0;
+            if (currentSlide >= slides.length) currentSlide = slides.length - 1;
+
+            updateSlideVisibility();
+        }
+      
+      function checkAnswers() {
+        const answers = {
+            q1: 'c', // Correct answer for Q1
+            q2: 'd', // Correct answer for Q2
+            q3: 'b', // Correct answer for Q3
+            q4: 'a', // Correct answer for Q4
+            q5: 'b', // Correct answer for Q5
+        };
+
+        let resultMessage = '';
+        let slideId = '';
+        
+        // Check answers for each slide
+        for (let i = 1; i <= 5; i++) {
+            const selectedOption = document.querySelector(`input[name="q${i}"]:checked`);
+            if (selectedOption) {
+                const userAnswer = selectedOption.value;
+                slideId = `result${Math.ceil(i / 2) + 5}`; // Determine the slide result section
+
+                if (userAnswer === answers[`q${i}`]) {
+                    resultMessage += `Q${i}: Correct!<br>`;
+                } else {
+                    resultMessage += `Q${i}: Incorrect. The correct answer is ${answers[`q${i}`].toUpperCase()}.<br>`;
+                }
+            } else {
+                resultMessage += `Q${i}: No answer selected.<br>`;
+            }
+        }
+        
+        document.getElementById(slideId).innerHTML = resultMessage;
+    }
+
+        // Initial visibility setup
+        updateSlideVisibility();
+    </script>
+</body>
+</html>  
